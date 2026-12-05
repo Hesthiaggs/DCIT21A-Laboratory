@@ -511,18 +511,14 @@
   opacity: 0;
 }
 
-#view-maya-feed:checked ~ .app-shell .person-maya,
 #view-leo-feed:checked ~ .app-shell .person-leo,
-#profile-maya:checked ~ .app-shell .person-maya,
 #profile-leo:checked ~ .app-shell .person-leo {
   color: #e85139;
   background: linear-gradient(105deg, #fce4dc, #fff2ec);
   box-shadow: 0 8px 22px rgb(91 50 38 / 9%);
 }
 
-#view-maya-feed:checked ~ .app-shell .person-maya .selected-bar,
 #view-leo-feed:checked ~ .app-shell .person-leo .selected-bar,
-#profile-maya:checked ~ .app-shell .person-maya .selected-bar,
 #profile-leo:checked ~ .app-shell .person-leo .selected-bar {
   opacity: 1;
 }
@@ -693,29 +689,17 @@ footer {
 }
 
 .site:has(#save-0:checked) .saved-video-0,
-.site:has(#save-1:checked) .saved-video-1,
 .site:has(#save-2:checked) .saved-video-2,
-.site:has(#save-3:checked) .saved-video-3,
 .site:has(#save-4:checked) .saved-video-4,
-.site:has(#save-5:checked) .saved-video-5,
 .site:has(#save-6:checked) .saved-video-6,
-.site:has(#save-7:checked) .saved-video-7,
 .site:has(#save-8:checked) .saved-video-8,
-.site:has(#save-9:checked) .saved-video-9,
 .site:has(#save-10:checked) .saved-video-10,
-.site:has(#save-11:checked) .saved-video-11,
 .site:has(#save-12:checked) .saved-video-12,
-.site:has(#save-13:checked) .saved-video-13,
 .site:has(#save-14:checked) .saved-video-14,
-.site:has(#save-15:checked) .saved-video-15,
 .site:has(#save-16:checked) .saved-video-16,
-.site:has(#save-17:checked) .saved-video-17,
 .site:has(#save-18:checked) .saved-video-18,
-.site:has(#save-19:checked) .saved-video-19,
 .site:has(#save-20:checked) .saved-video-20,
-.site:has(#save-21:checked) .saved-video-21,
-.site:has(#save-22:checked) .saved-video-22,
-.site:has(#save-23:checked) .saved-video-23 {
+.site:has(#save-22:checked) .saved-video-22 {
   display: block;
 }
 
@@ -874,11 +858,6 @@ footer {
   font-size: 9px;
 }
 
-.maya-home-card {
-  top: 218px;
-  right: 1%;
-  transform: rotate(2deg);
-}
 
 .leo-home-card {
   bottom: 4px;
@@ -1066,17 +1045,14 @@ footer {
   display: none;
 }
 
-#view-maya-feed:checked ~ .app-shell .panel-stack,
 #view-leo-feed:checked ~ .app-shell .panel-stack {
   display: grid;
 }
 
-#profile-maya:checked ~ .app-shell .portfolio-stack,
 #profile-leo:checked ~ .app-shell .portfolio-stack {
   display: grid;
 }
 
-#profile-maya:checked ~ .app-shell .portfolio-maya,
 #profile-leo:checked ~ .app-shell .portfolio-leo {
   display: block;
 }
@@ -1092,7 +1068,6 @@ footer {
     visibility 200ms cubic-bezier(0, 0, 0.58, 1);
 }
 
-#view-maya-feed:checked ~ .app-shell .panel-maya,
 #view-leo-feed:checked ~ .app-shell .panel-leo {
   z-index: 1;
   opacity: 1;
@@ -1470,85 +1445,49 @@ footer {
 }
 
 .site:has(#save-0:checked) label[for="save-0"],
-.site:has(#save-1:checked) label[for="save-1"],
 .site:has(#save-2:checked) label[for="save-2"],
-.site:has(#save-3:checked) label[for="save-3"],
 .site:has(#save-4:checked) label[for="save-4"],
-.site:has(#save-5:checked) label[for="save-5"],
 .site:has(#save-6:checked) label[for="save-6"],
-.site:has(#save-7:checked) label[for="save-7"],
 .site:has(#save-8:checked) label[for="save-8"],
-.site:has(#save-9:checked) label[for="save-9"],
 .site:has(#save-10:checked) label[for="save-10"],
-.site:has(#save-11:checked) label[for="save-11"],
 .site:has(#save-12:checked) label[for="save-12"],
-.site:has(#save-13:checked) label[for="save-13"],
 .site:has(#save-14:checked) label[for="save-14"],
-.site:has(#save-15:checked) label[for="save-15"],
 .site:has(#save-16:checked) label[for="save-16"],
-.site:has(#save-17:checked) label[for="save-17"],
 .site:has(#save-18:checked) label[for="save-18"],
-.site:has(#save-19:checked) label[for="save-19"],
 .site:has(#save-20:checked) label[for="save-20"],
-.site:has(#save-21:checked) label[for="save-21"],
-.site:has(#save-22:checked) label[for="save-22"],
-.site:has(#save-23:checked) label[for="save-23"] {
+.site:has(#save-22:checked) label[for="save-22"] {
   border-color: #e85139;
   color: #fff;
   background: #e85139;
 }
 
 .site:has(#save-0:checked) label[for="save-0"] .unsaved-text,
-.site:has(#save-1:checked) label[for="save-1"] .unsaved-text,
 .site:has(#save-2:checked) label[for="save-2"] .unsaved-text,
-.site:has(#save-3:checked) label[for="save-3"] .unsaved-text,
 .site:has(#save-4:checked) label[for="save-4"] .unsaved-text,
-.site:has(#save-5:checked) label[for="save-5"] .unsaved-text,
 .site:has(#save-6:checked) label[for="save-6"] .unsaved-text,
-.site:has(#save-7:checked) label[for="save-7"] .unsaved-text,
 .site:has(#save-8:checked) label[for="save-8"] .unsaved-text,
-.site:has(#save-9:checked) label[for="save-9"] .unsaved-text,
 .site:has(#save-10:checked) label[for="save-10"] .unsaved-text,
-.site:has(#save-11:checked) label[for="save-11"] .unsaved-text,
 .site:has(#save-12:checked) label[for="save-12"] .unsaved-text,
-.site:has(#save-13:checked) label[for="save-13"] .unsaved-text,
 .site:has(#save-14:checked) label[for="save-14"] .unsaved-text,
-.site:has(#save-15:checked) label[for="save-15"] .unsaved-text,
 .site:has(#save-16:checked) label[for="save-16"] .unsaved-text,
-.site:has(#save-17:checked) label[for="save-17"] .unsaved-text,
 .site:has(#save-18:checked) label[for="save-18"] .unsaved-text,
-.site:has(#save-19:checked) label[for="save-19"] .unsaved-text,
 .site:has(#save-20:checked) label[for="save-20"] .unsaved-text,
-.site:has(#save-21:checked) label[for="save-21"] .unsaved-text,
-.site:has(#save-22:checked) label[for="save-22"] .unsaved-text,
-.site:has(#save-23:checked) label[for="save-23"] .unsaved-text {
+.site:has(#save-22:checked) label[for="save-22"] .unsaved-text {
   display: none;
 }
 
 .site:has(#save-0:checked) label[for="save-0"] .saved-text,
-.site:has(#save-1:checked) label[for="save-1"] .saved-text,
 .site:has(#save-2:checked) label[for="save-2"] .saved-text,
-.site:has(#save-3:checked) label[for="save-3"] .saved-text,
 .site:has(#save-4:checked) label[for="save-4"] .saved-text,
-.site:has(#save-5:checked) label[for="save-5"] .saved-text,
 .site:has(#save-6:checked) label[for="save-6"] .saved-text,
-.site:has(#save-7:checked) label[for="save-7"] .saved-text,
 .site:has(#save-8:checked) label[for="save-8"] .saved-text,
-.site:has(#save-9:checked) label[for="save-9"] .saved-text,
 .site:has(#save-10:checked) label[for="save-10"] .saved-text,
-.site:has(#save-11:checked) label[for="save-11"] .saved-text,
 .site:has(#save-12:checked) label[for="save-12"] .saved-text,
-.site:has(#save-13:checked) label[for="save-13"] .saved-text,
 .site:has(#save-14:checked) label[for="save-14"] .saved-text,
-.site:has(#save-15:checked) label[for="save-15"] .saved-text,
 .site:has(#save-16:checked) label[for="save-16"] .saved-text,
-.site:has(#save-17:checked) label[for="save-17"] .saved-text,
 .site:has(#save-18:checked) label[for="save-18"] .saved-text,
-.site:has(#save-19:checked) label[for="save-19"] .saved-text,
 .site:has(#save-20:checked) label[for="save-20"] .saved-text,
-.site:has(#save-21:checked) label[for="save-21"] .saved-text,
-.site:has(#save-22:checked) label[for="save-22"] .saved-text,
-.site:has(#save-23:checked) label[for="save-23"] .saved-text {
+.site:has(#save-22:checked) label[for="save-22"] .saved-text {
   display: inline;
 }
 
@@ -2109,14 +2048,11 @@ footer {
   color: #91a097;
 }
 
-#theme-dark:checked ~ .app-shell .person-maya,
 #theme-dark:checked ~ .app-shell .person-leo {
   box-shadow: none;
 }
 
-.site:has(#theme-dark:checked):has(#view-maya-feed:checked) .person-maya,
 .site:has(#theme-dark:checked):has(#view-leo-feed:checked) .person-leo,
-.site:has(#theme-dark:checked):has(#profile-maya:checked) .person-maya,
 .site:has(#theme-dark:checked):has(#profile-leo:checked) .person-leo {
   color: #ff806b;
   background: linear-gradient(105deg, #3a211d, #2a1d19);
@@ -2542,9 +2478,6 @@ footer {
     height: 170px;
   }
 
-  .maya-home-card {
-    top: 168px;
-  }
 
   .leo-home-card {
     left: 15%;
