@@ -25,7 +25,7 @@
     <!-- CSS-driven state controls for views, theme, and saved videos. -->
     <div class="site">
       <input class="state-control" type="checkbox" id="theme-dark" aria-label="Use dark mode"/>
-      <input class="state-control" type="checkbox" id="sidebar-hidden" aria-label="Hide sidebar"/>
+      <input class="state-control" type="checkbox" id="sidebar-hidden" aria-label="Toggle sidebar"/>
       <input class="state-control" type="radio" id="view-home" name="view" checked=""/>
       <input class="state-control" type="radio" id="view-britt-feed" name="view"/>
       <input class="state-control" type="radio" id="view-yasmin-feed" name="view"/>
@@ -51,7 +51,7 @@
       <!-- Main application shell -->
       <div class="app-shell">
         <header class="topbar">
-          <label class="menu-button" for="sidebar-hidden" title="Show or hide sidebar">
+          <label class="menu-button" for="sidebar-hidden" title="Show or hide sidebar" aria-label="Toggle sidebar" aria-controls="site-sidebar" aria-expanded="true">
           <img class="menu-icon" src="assets/f02e0.svg" alt=""/></label>
           <div class="brand">
             <span class="brand-mark">
@@ -62,11 +62,24 @@
           </div>
           <div class="account">
             <label class="theme-toggle" for="theme-dark"><span class="light-label">Light</span><span class="dark-label">Dark</span><span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span></label>
-            <img class="bell" src="assets/e1c23.svg" alt="Notifications"/><label class="account-profile" for="profile-britt" title="Open my profile">
+            <div class="notification-wrap">
+              <button class="notification-button" id="notification-toggle" type="button" aria-label="Notifications" aria-controls="notification-panel" aria-expanded="false">
+                <img class="bell" src="assets/e1c23.svg" alt=""/>
+              </button>
+              <section class="notification-panel" id="notification-panel" aria-labelledby="notification-title" role="region" hidden>
+                <div class="notification-panel-header">
+                  <h2 id="notification-title">Notifications</h2>
+                  <button class="notification-close" id="notification-close" type="button">Close</button>
+                </div>
+                <p class="notification-empty">You're all caught up.</p>
+                <p class="notification-help">New activity from your profiles will show up here.</p>
+              </section>
+            </div>
+            <label class="account-profile" for="profile-britt" title="Open my profile">
             <img class="avatar" src="assets/britt-avatar.jpg" alt="Open my profile"/><span class="account-profile-label">My profile</span></label>
           </div>
         </header>
-        <aside class="sidebar">
+        <aside class="sidebar" id="site-sidebar">
           <nav class="primary-nav" aria-label="Primary">
             <label for="view-home">
             <img src="assets/2131d.svg" alt=""/><span>Discover</span></label><label for="view-saved">
@@ -105,6 +118,7 @@
             </footer>
           </div>
         </aside>
+        <label class="sidebar-backdrop" for="sidebar-hidden" aria-label="Close sidebar"></label>
         <main class="main-content" id="discover">
           <!-- Discover and Saved video collections -->
           <section class="home-page" id="home">

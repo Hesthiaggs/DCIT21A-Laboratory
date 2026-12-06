@@ -295,6 +295,103 @@
   height: 22px;
 }
 
+.notification-wrap {
+  position: relative;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+}
+
+.notification-button {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  color: #192823;
+  background: transparent;
+  transition: background 180ms ease;
+}
+
+.notification-button:hover,
+.notification-button[aria-expanded="true"] {
+  background: #f6e9e3;
+}
+
+.notification-button:focus-visible,
+.notification-close:focus-visible {
+  outline: 2px solid #e85139;
+  outline-offset: 3px;
+}
+
+.notification-panel {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 12px);
+  right: 0;
+  box-sizing: border-box;
+  width: min(340px, calc(100vw - 24px));
+  max-height: min(70vh, 480px);
+  overflow: auto;
+  padding: 20px;
+  border: 1px solid rgb(25 40 35 / 10%);
+  border-radius: 18px;
+  color: #192823;
+  background: #fffdf9;
+  box-shadow: 0 18px 45px rgb(25 40 35 / 18%);
+}
+
+.notification-panel[hidden] {
+  display: none;
+}
+
+.notification-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.notification-panel-header h2 {
+  margin: 0;
+  font-family: "Inter:Semi Bold", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.notification-close {
+  cursor: pointer;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 8px;
+  color: #e85139;
+  background: transparent;
+  font-family: "Inter:Medium", Arial, sans-serif;
+  font-size: 11px;
+}
+
+.notification-close:hover {
+  background: #fff1eb;
+}
+
+.notification-empty {
+  margin: 26px 0 6px;
+  font-family: "Inter:Semi Bold", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.notification-help {
+  margin: 0;
+  color: #78817c;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
 .avatar {
   width: 40px;
   height: 40px;
@@ -340,7 +437,7 @@
   top: 80px;
   display: flex;
   height: calc(100dvh - 80px);
-  min-height: 740px;
+  min-height: min(740px, calc(100dvh - 80px));
   flex-direction: column;
   border-right: 1px solid rgb(25 40 35 / 9%);
   background: rgb(255 252 247 / 92%);
@@ -348,6 +445,10 @@
   transition:
     opacity 220ms ease,
     transform 260ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.sidebar-backdrop {
+  display: none;
 }
 
 .primary-nav {
@@ -1049,12 +1150,15 @@
 
 .portfolio-stack {
   display: none;
+  min-width: 0;
   max-width: 1240px;
+  grid-template-columns: minmax(0, 1fr);
   margin: 0 auto;
 }
 
 .portfolio-profile {
   display: none;
+  min-width: 0;
 }
 
 #view-britt-feed:checked ~ .app-shell .panel-stack-britt {
@@ -2279,6 +2383,33 @@
   filter: invert(1) brightness(1.8);
 }
 
+#theme-dark:checked ~ .app-shell .notification-button {
+  color: #edf4ef;
+}
+
+#theme-dark:checked ~ .app-shell .notification-button:hover,
+#theme-dark:checked ~ .app-shell .notification-button[aria-expanded="true"] {
+  background: #33211d;
+}
+
+#theme-dark:checked ~ .app-shell .notification-panel {
+  border-color: rgb(255 255 255 / 10%);
+  color: #edf4ef;
+  background: #18211b;
+}
+
+#theme-dark:checked ~ .app-shell .notification-close {
+  color: #ff806b;
+}
+
+#theme-dark:checked ~ .app-shell .notification-close:hover {
+  background: #33211d;
+}
+
+#theme-dark:checked ~ .app-shell .notification-help {
+  color: #aab6ae;
+}
+
 #theme-dark:checked ~ .app-shell .sidebar {
   border-right-color: rgb(255 255 255 / 8%);
   background: rgb(18 26 21 / 94%);
@@ -2725,24 +2856,52 @@
   }
 }
 
+@media (max-width: 900px) {
+  .portfolio-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 52px 24px;
+  }
+
+  .skill-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 820px) {
+  .project-grid,
+  .project-grid.single-project-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-card:last-child {
+    grid-column: auto;
+  }
+}
+
 @media (max-width: 760px) {
+  body {
+    min-width: 0;
+  }
+
   .app-shell {
     display: block;
   }
 
   .topbar {
     height: 68px;
-    padding: 0 18px;
+    gap: 8px;
+    padding: 0 14px;
   }
 
-  .search,
-  .bell {
+  .search {
     display: none;
   }
 
   .brand {
     margin-left: 0;
-    font-size: 23px;
+    gap: 8px;
+    font-size: clamp(18px, 5vw, 23px);
   }
 
   .brand-mark {
@@ -2752,6 +2911,31 @@
 
   .account-profile {
     padding-right: 3px;
+  }
+
+  .account {
+    gap: 8px;
+  }
+
+  .theme-toggle {
+    gap: 0;
+  }
+
+  .theme-toggle .light-label,
+  #theme-dark:checked ~ .app-shell .theme-toggle .dark-label {
+    display: none;
+  }
+
+  .notification-button {
+    width: 32px;
+    height: 32px;
+  }
+
+  .notification-panel {
+    position: fixed;
+    top: 78px;
+    right: 16px;
+    width: min(340px, calc(100% - 32px));
   }
 
   .account-profile-label {
@@ -2767,32 +2951,53 @@
 
   .sidebar {
     box-sizing: border-box;
-    position: sticky;
+    position: fixed;
     z-index: 15;
     top: 68px;
-    display: block;
-    width: 100%;
-    height: auto;
+    left: 0;
+    display: flex;
+    width: min(248px, calc(100vw - 56px));
+    height: calc(100dvh - 68px);
     min-height: 0;
-    padding: 10px 14px;
+    padding: 0 0 18px;
     border-right: 0;
-    border-bottom: 1px solid #e5e8e3;
+    border-bottom: 0;
+    box-shadow: 14px 0 35px rgb(25 40 35 / 16%);
+    overflow-y: auto;
   }
 
   #sidebar-hidden:checked ~ .app-shell .sidebar {
-    display: none;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(-100%);
   }
 
-  .primary-nav,
-  .people-heading,
-  .sidebar-bottom {
-    display: none;
+  #sidebar-hidden:not(:checked) ~ .app-shell .sidebar {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateX(0);
+  }
+
+  #sidebar-hidden:not(:checked) ~ .app-shell .sidebar-backdrop {
+    position: fixed;
+    z-index: 14;
+    inset: 68px 0 0;
+    display: block;
+    background: rgb(25 40 35 / 30%);
+  }
+
+  #sidebar-hidden:checked ~ .app-shell .menu-button {
+    background: transparent;
+  }
+
+  #sidebar-hidden:not(:checked) ~ .app-shell .menu-button {
+    background: #fce4dc;
   }
 
   .people-list {
-    grid-template-columns: 1fr 1fr;
-    gap: 8px;
-    padding: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    padding: 0 12px;
   }
 
   .person {
@@ -2814,7 +3019,7 @@
   }
 
   .person small {
-    max-width: 74px;
+    max-width: 145px;
     overflow: hidden;
     font-size: 9px;
     text-overflow: ellipsis;

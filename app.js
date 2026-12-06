@@ -639,6 +639,79 @@ function syncSaveControl(saveControl) {
 }
 
 document.querySelectorAll(".save-control").forEach(syncSaveControl);
+
+const notificationToggle = document.getElementById("notification-toggle");
+const notificationPanel = document.getElementById("notification-panel");
+const notificationClose = document.getElementById("notification-close");
+const notificationWrap = document.querySelector(".notification-wrap");
+if (
+  !notificationToggle ||
+  !notificationPanel ||
+  !notificationClose ||
+  !notificationWrap
+) {
+  throw new Error("The notifications interface is incomplete.");
+}
+
+const setNotificationPanelOpen = (open) => {
+  notificationPanel.hidden = !open;
+  notificationToggle.setAttribute("aria-expanded", String(open));
+};
+
+notificationToggle.addEventListener("click", () => {
+  setNotificationPanelOpen(notificationPanel.hidden);
+});
+notificationClose.addEventListener("click", () => {
+  setNotificationPanelOpen(false);
+  notificationToggle.focus();
+});
+document.addEventListener("click", (event) => {
+  if (
+    !notificationPanel.hidden &&
+    event.target instanceof Node &&
+    !notificationWrap.contains(event.target)
+  ) {
+    setNotificationPanelOpen(false);
+  }
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !notificationPanel.hidden) {
+    setNotificationPanelOpen(false);
+    notificationToggle.focus();
+  }
+});
+
+const sidebarToggle = document.getElementById("sidebar-hidden");
+const sidebar = document.querySelector(".sidebar");
+const menuButton = document.querySelector(".menu-button");
+const mobileSidebarQuery = window.matchMedia("(max-width: 760px)");
+if (!sidebarToggle || !sidebar || !menuButton) {
+  throw new Error("The sidebar controls are incomplete.");
+}
+
+const syncSidebarAccessibility = () => {
+  menuButton.setAttribute("aria-expanded", String(!sidebarToggle.checked));
+};
+
+const syncSidebarForViewport = () => {
+  sidebarToggle.checked = mobileSidebarQuery.matches;
+  syncSidebarAccessibility();
+};
+
+syncSidebarForViewport();
+mobileSidebarQuery.addEventListener("change", syncSidebarForViewport);
+sidebarToggle.addEventListener("change", syncSidebarAccessibility);
+sidebar.addEventListener("click", (event) => {
+  if (
+    mobileSidebarQuery.matches &&
+    event.target instanceof Element &&
+    event.target.closest("label")
+  ) {
+    sidebarToggle.checked = true;
+    syncSidebarAccessibility();
+  }
+});
+
 document.addEventListener("change", (event) => {
   const target = event.target;
   if (!(target instanceof HTMLInputElement)) {
