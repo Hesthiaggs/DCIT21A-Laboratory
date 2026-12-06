@@ -6,43 +6,49 @@
     <meta name="description" content="Sideplay — people-powered video discovery" />
     <title>Sideplay</title>
     <link rel="stylesheet" href="styles.css" />
+    <!-- Preload the icons, avatars, and thumbnails used across the page. -->
+    <link rel="preload" as="image" href="assets/f02e0.svg" />
+    <link rel="preload" as="image" href="assets/754f5.svg" />
+    <link rel="preload" as="image" href="assets/cc949.svg" />
+    <link rel="preload" as="image" href="assets/e1c23.svg" />
+    <link rel="preload" as="image" href="assets/2131d.svg" />
+    <link rel="preload" as="image" href="assets/b3ce2.svg" />
+    <link rel="preload" as="image" href="assets/britt-avatar.jpg" />
+    <link rel="preload" as="image" href="assets/f02e4.png" />
+    <link rel="preload" as="image" href="assets/44787.png" />
+    <link rel="preload" as="image" href="assets/0ca6c.png" />
+    <link rel="preload" as="image" href="assets/2d278.png" />
+    <link rel="preload" as="image" href="assets/bd9c6.png" />
+    <link rel="preload" as="image" href="assets/5233c.png" />
   </head>
   <body>
-    <link rel="preload" as="image" href="assets/f02e0.svg"/>
-    <link rel="preload" as="image" href="assets/754f5.svg"/>
-    <link rel="preload" as="image" href="assets/cc949.svg"/>
-    <link rel="preload" as="image" href="assets/e1c23.svg"/>
-    <link rel="preload" as="image" href="assets/2131d.svg"/>
-    <link rel="preload" as="image" href="assets/b3ce2.svg"/>
-    <link rel="preload" as="image" href="assets/britt-avatar.svg"/>
-    <link rel="preload" as="image" href="assets/0df61.svg"/>
-    <link rel="preload" as="image" href="assets/f02e4.png"/>
-    <link rel="preload" as="image" href="assets/44787.png"/>
-    <link rel="preload" as="image" href="assets/0ca6c.png"/>
-    <link rel="preload" as="image" href="assets/e9bb5.png"/>
-    <link rel="preload" as="image" href="assets/2d278.png"/>
-    <link rel="preload" as="image" href="assets/bd9c6.png"/>
-    <link rel="preload" as="image" href="assets/5233c.png"/>
-    <link rel="preload" as="image" href="assets/73d6c.png"/>
+    <!-- CSS-driven state controls for views, theme, and saved videos. -->
     <div class="site">
       <input class="state-control" type="checkbox" id="theme-dark" aria-label="Use dark mode"/>
       <input class="state-control" type="checkbox" id="sidebar-hidden" aria-label="Hide sidebar"/>
       <input class="state-control" type="radio" id="view-home" name="view" checked=""/>
-      <input class="state-control" type="radio" id="view-leo-feed" name="view"/>
+      <input class="state-control" type="radio" id="view-britt-feed" name="view"/>
+      <input class="state-control" type="radio" id="view-yasmin-feed" name="view"/>
+      <input class="state-control" type="radio" id="view-sean-feed" name="view"/>
+      <input class="state-control" type="radio" id="view-fitz-feed" name="view"/>
+      <input class="state-control" type="radio" id="view-john-feed" name="view"/>
       <input class="state-control" type="radio" id="view-saved" name="view"/>
-      <input class="state-control" type="radio" id="profile-leo" name="view"/>
-      <input class="state-control save-control" type="checkbox" id="save-0" aria-label="Save A quiet week in Kyoto, Japan from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-2" aria-label="Save Building my first custom keyboard from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-4" aria-label="Save Turning rough concepts into clear visuals from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-6" aria-label="Save How to find your own design style from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-8" aria-label="Save Three editing shortcuts I use every day from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-10" aria-label="Save Building a portable creative toolkit from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-12" aria-label="Save My simple workflow for better videos from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-14" aria-label="Save Tuning my keyboard for a better workflow from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-16" aria-label="Save What travel taught me about better tools from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-18" aria-label="Save Taking the scenic route for once from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-20" aria-label="Save A practical desk setup for creative work from Leo"/>
-      <input class="state-control save-control" type="checkbox" id="save-22" aria-label="Save From a blank page to a better idea from Leo"/>
+      <input class="state-control" type="radio" id="profile-britt" name="view"/>
+      <input class="state-control" type="radio" id="profile-yasmin" name="view"/>
+      <input class="state-control" type="radio" id="profile-sean" name="view"/>
+      <input class="state-control" type="radio" id="profile-fitz" name="view"/>
+      <input class="state-control" type="radio" id="profile-john" name="view"/>
+      <input class="state-control save-control" type="checkbox" id="save-0" aria-label="Save A quiet week in Kyoto, Japan from Britt John C. Bagotchay"/>
+      <input class="state-control save-control" type="checkbox" id="save-2" aria-label="Save Building my first custom keyboard from Britt John C. Bagotchay"/>
+      <input class="state-control save-control" type="checkbox" id="save-4" aria-label="Save Turning rough concepts into clear visuals from Britt John C. Bagotchay"/>
+      <input class="state-control save-control" type="checkbox" id="save-6" aria-label="Save How to find your own design style from Britt John C. Bagotchay"/>
+      <input class="state-control save-control" type="checkbox" id="save-8" aria-label="Save Three editing shortcuts I use every day from Britt John C. Bagotchay"/>
+      <input class="state-control save-control" type="checkbox" id="save-10" aria-label="Save Building a portable creative toolkit from Britt John C. Bagotchay"/>
+      <input class="state-control save-control" type="checkbox" id="save-12" aria-label="Save My simple workflow for better videos from Britt John C. Bagotchay"/>
+      <input class="state-control save-control" type="checkbox" id="save-14" aria-label="Save Tuning my keyboard for a better workflow from Britt John C. Bagotchay"/>
+      <input class="state-control save-control" type="checkbox" id="save-16" aria-label="Save What travel taught me about better tools from Britt John C. Bagotchay"/>
+      <input class="state-control save-control" type="checkbox" id="save-18" aria-label="Save Taking the scenic route for once from Britt John C. Bagotchay"/>
+      <!-- Main application shell -->
       <div class="app-shell">
         <header class="topbar">
           <label class="menu-button" for="sidebar-hidden" title="Show or hide sidebar">
@@ -56,8 +62,8 @@
           </div>
           <div class="account">
             <label class="theme-toggle" for="theme-dark"><span class="light-label">Light</span><span class="dark-label">Dark</span><span class="toggle-track" aria-hidden="true"><span class="toggle-knob"></span></span></label>
-            <img class="bell" src="assets/e1c23.svg" alt="Notifications"/><label class="account-profile" for="profile-leo" title="Open my profile">
-            <img class="avatar" src="assets/britt-avatar.svg" alt="Open my profile"/><span class="account-profile-label">My profile</span></label>
+            <img class="bell" src="assets/e1c23.svg" alt="Notifications"/><label class="account-profile" for="profile-britt" title="Open my profile">
+            <img class="avatar" src="assets/britt-avatar.jpg" alt="Open my profile"/><span class="account-profile-label">My profile</span></label>
           </div>
         </header>
         <aside class="sidebar">
@@ -67,26 +73,32 @@
             <img src="assets/b3ce2.svg" alt=""/><span>Saved videos</span></label>
           </nav>
           <div class="people-heading">
-            <span>YOUR PEOPLE</span><span>01</span>
+            <span>Profiles</span><span>05</span>
           </div>
           <div class="people-list">
-            <div class="person person-leo">
-              <span class="selected-bar" aria-hidden="true"></span><label class="person-main" for="view-leo-feed">
-              <img src="assets/britt-avatar.svg" alt=""/><span><strong>Britt John Bagotchay</strong><small>Gaming, music &amp; stories</small></span></label>
+            <div class="person person-britt">
+              <span class="selected-bar" aria-hidden="true"></span><label class="person-main" for="view-britt-feed">
+              <img src="assets/britt-avatar.jpg" alt=""/><span><strong>Britt John C. Bagotchay</strong><small>Gaming, modding &amp; sports</small></span></label>
             </div>
-          </div><a class="find-people" href="#find">
-          <img src="assets/0df61.svg" alt=""/>Find your people</a>
+            <div class="person person-yasmin">
+              <span class="selected-bar" aria-hidden="true"></span><label class="person-main" for="view-yasmin-feed" title="Yasmin Ahlexia M. Burgonia">
+              <img src="assets/yasmin-avatar.jpg" alt=""/><span><strong>Yasmin Ahlexia M. Burgonia</strong><small>Design, gaming &amp; music</small></span></label>
+            </div>
+            <div class="person person-sean">
+              <span class="selected-bar" aria-hidden="true"></span><label class="person-main" for="view-sean-feed" title="Sean Levin Causaren">
+              <img src="assets/sean-avatar.png" alt=""/><span><strong>Sean Levin Causaren</strong><small>Gaming &amp; puzzles</small></span></label>
+            </div>
+            <div class="person person-fitz">
+              <span class="selected-bar" aria-hidden="true"></span><label class="person-main" for="view-fitz-feed" title="Fitz Francis Lilam">
+              <img src="assets/fitz-avatar.png" alt=""/><span><strong>Fitz Francis Lilam</strong><small>History, sports &amp; more</small></span></label>
+            </div>
+            <div class="person person-john">
+              <span class="selected-bar" aria-hidden="true"></span><label class="person-main" for="view-john-feed" title="John Carl Bernardez">
+              <img src="assets/john-avatar.jpg" alt=""/><span><strong>John Carl Bernardez</strong><small>Gaming, history &amp; outdoors</small></span></label>
+            </div>
+          </div>
           <div class="sidebar-bottom">
-            <div class="curation-note">
-              <strong>Less scrolling.<br/>More good finds.</strong>
-              <p>
-                A little corner of the internet,<br/>curated by people you trust.
-              </p>
-            </div>
             <footer>
-              <p>
-                About  ·  Guidelines  ·  Privacy
-              </p>
               <p>
                 ©2026 Sideplay
               </p>
@@ -94,6 +106,7 @@
           </div>
         </aside>
         <main class="main-content" id="discover">
+          <!-- Discover and Saved video collections -->
           <section class="home-page" id="home">
             <section class="home-library discover-library" aria-label="All videos">
               <div class="video-grid home-video-grid">
@@ -111,7 +124,7 @@
                   </p>
                   <p class="stats">
                     182K views · 2 weeks ago
-                  </p><label class="video-curator" for="profile-leo">
+                  </p><label class="video-curator" for="profile-britt">
                   <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-0">
                   <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                 </article>
@@ -130,7 +143,7 @@
                   </p>
                   <p class="stats">
                     94K views · 4 days ago
-                  </p><label class="video-curator" for="profile-leo">
+                  </p><label class="video-curator" for="profile-britt">
                   <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-2">
                   <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                 </article>
@@ -149,7 +162,7 @@
                   </p>
                   <p class="stats">
                     48K views · 1 week ago
-                  </p><label class="video-curator" for="profile-leo">
+                  </p><label class="video-curator" for="profile-britt">
                   <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-4">
                   <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                 </article>
@@ -168,7 +181,7 @@
                   </p>
                   <p class="stats">
                     24K views · 5 days ago
-                  </p><label class="video-curator" for="profile-leo">
+                  </p><label class="video-curator" for="profile-britt">
                   <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-6">
                   <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                 </article>
@@ -187,7 +200,7 @@
                   </p>
                   <p class="stats">
                     64K views · 5 days ago
-                  </p><label class="video-curator" for="profile-leo">
+                  </p><label class="video-curator" for="profile-britt">
                   <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-8">
                   <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                 </article>
@@ -206,7 +219,7 @@
                   </p>
                   <p class="stats">
                     57K views · 9 days ago
-                  </p><label class="video-curator" for="profile-leo">
+                  </p><label class="video-curator" for="profile-britt">
                   <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-10">
                   <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                 </article>
@@ -225,7 +238,7 @@
                   </p>
                   <p class="stats">
                     56K views · 1 week ago
-                  </p><label class="video-curator" for="profile-leo">
+                  </p><label class="video-curator" for="profile-britt">
                   <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-12">
                   <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                 </article>
@@ -244,7 +257,7 @@
                   </p>
                   <p class="stats">
                     81K views · 6 days ago
-                  </p><label class="video-curator" for="profile-leo">
+                  </p><label class="video-curator" for="profile-britt">
                   <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-14">
                   <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                 </article>
@@ -263,7 +276,7 @@
                   </p>
                   <p class="stats">
                     74K views · 3 weeks ago
-                  </p><label class="video-curator" for="profile-leo">
+                  </p><label class="video-curator" for="profile-britt">
                   <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-16">
                   <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                 </article>
@@ -282,46 +295,8 @@
                   </p>
                   <p class="stats">
                     68K views · 6 days ago
-                  </p><label class="video-curator" for="profile-leo">
+                  </p><label class="video-curator" for="profile-britt">
                   <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-18">
-                  <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
-                </article>
-                
-                <article class="video-card">
-                  <div class="thumbnail">
-                    <img src="assets/bd9c6.png" alt=""/><span class="duration">18:08</span>
-                  </div>
-                  <div class="video-title-row">
-                    <h3>
-                      A practical desk setup for creative work
-                    </h3><span class="more" aria-hidden="true">⋮</span>
-                  </div>
-                  <p class="channel">
-                    The Creative Practice
-                  </p>
-                  <p class="stats">
-                    103K views · 2 weeks ago
-                  </p><label class="video-curator" for="profile-leo">
-                  <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-20">
-                  <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
-                </article>
-                
-                <article class="video-card">
-                  <div class="thumbnail">
-                    <img src="assets/44787.png" alt=""/><span class="duration">15:32</span>
-                  </div>
-                  <div class="video-title-row">
-                    <h3>
-                      From a blank page to a better idea
-                    </h3><span class="more" aria-hidden="true">⋮</span>
-                  </div>
-                  <p class="channel">
-                    Studio Notes
-                  </p>
-                  <p class="stats">
-                    42K views · 3 days ago
-                  </p><label class="video-curator" for="profile-leo">
-                  <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-22">
                   <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                 </article>
                 
@@ -356,7 +331,7 @@
                 </p>
                 <p class="stats">
                   182K views · 2 weeks ago
-                </p><label class="video-curator" for="profile-leo">
+                </p><label class="video-curator" for="profile-britt">
                 <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-0">
                 <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
               </article>
@@ -375,7 +350,7 @@
                 </p>
                 <p class="stats">
                   94K views · 4 days ago
-                </p><label class="video-curator" for="profile-leo">
+                </p><label class="video-curator" for="profile-britt">
                 <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-2">
                 <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
               </article>
@@ -394,7 +369,7 @@
                 </p>
                 <p class="stats">
                   48K views · 1 week ago
-                </p><label class="video-curator" for="profile-leo">
+                </p><label class="video-curator" for="profile-britt">
                 <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-4">
                 <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
               </article>
@@ -413,7 +388,7 @@
                 </p>
                 <p class="stats">
                   24K views · 5 days ago
-                </p><label class="video-curator" for="profile-leo">
+                </p><label class="video-curator" for="profile-britt">
                 <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-6">
                 <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
               </article>
@@ -432,7 +407,7 @@
                 </p>
                 <p class="stats">
                   64K views · 5 days ago
-                </p><label class="video-curator" for="profile-leo">
+                </p><label class="video-curator" for="profile-britt">
                 <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-8">
                 <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
               </article>
@@ -451,7 +426,7 @@
                 </p>
                 <p class="stats">
                   57K views · 9 days ago
-                </p><label class="video-curator" for="profile-leo">
+                </p><label class="video-curator" for="profile-britt">
                 <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-10">
                 <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
               </article>
@@ -470,7 +445,7 @@
                 </p>
                 <p class="stats">
                   56K views · 1 week ago
-                </p><label class="video-curator" for="profile-leo">
+                </p><label class="video-curator" for="profile-britt">
                 <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-12">
                 <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
               </article>
@@ -489,7 +464,7 @@
                 </p>
                 <p class="stats">
                   81K views · 6 days ago
-                </p><label class="video-curator" for="profile-leo">
+                </p><label class="video-curator" for="profile-britt">
                 <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-14">
                 <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
               </article>
@@ -508,7 +483,7 @@
                 </p>
                 <p class="stats">
                   74K views · 3 weeks ago
-                </p><label class="video-curator" for="profile-leo">
+                </p><label class="video-curator" for="profile-britt">
                 <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-16">
                 <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
               </article>
@@ -527,79 +502,42 @@
                 </p>
                 <p class="stats">
                   68K views · 6 days ago
-                </p><label class="video-curator" for="profile-leo">
+                </p><label class="video-curator" for="profile-britt">
                 <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-18">
-                <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
-              </article>
-              
-              <article class="video-card saved-video saved-video-20">
-                <div class="thumbnail">
-                  <img src="assets/bd9c6.png" alt=""/><span class="duration">18:08</span>
-                </div>
-                <div class="video-title-row">
-                  <h3>
-                    A practical desk setup for creative work
-                  </h3><span class="more" aria-hidden="true">⋮</span>
-                </div>
-                <p class="channel">
-                  The Creative Practice
-                </p>
-                <p class="stats">
-                  103K views · 2 weeks ago
-                </p><label class="video-curator" for="profile-leo">
-                <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-20">
-                <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
-              </article>
-              
-              <article class="video-card saved-video saved-video-22">
-                <div class="thumbnail">
-                  <img src="assets/44787.png" alt=""/><span class="duration">15:32</span>
-                </div>
-                <div class="video-title-row">
-                  <h3>
-                    From a blank page to a better idea
-                  </h3><span class="more" aria-hidden="true">⋮</span>
-                </div>
-                <p class="channel">
-                  Studio Notes
-                </p>
-                <p class="stats">
-                  42K views · 3 days ago
-                </p><label class="video-curator" for="profile-leo">
-                <img src="assets/74ddc.png" alt=""/><span><strong>Britt John Bagotchay</strong></span><span class="curator-arrow" aria-hidden="true">→</span></label><label class="save-button" for="save-22">
                 <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
               </article>
               
             </div>
           </section>
-          <div class="panel-stack">
-            <section class="creator-panel panel-leo" aria-label="Britt John Bagotchay&#x27;s video picks">
+          <!-- Britt's video feed -->
+          <div class="panel-stack panel-stack-britt">
+            <section class="creator-panel panel-britt" aria-label="Britt John C. Bagotchay&#x27;s video picks">
               <div class="creator-profile">
                 <p class="eyebrow">
                   GOOD TASTE IS BETTER SHARED
                 </p>
                 <div class="profile-main">
-                  <img class="profile-portrait" src="assets/britt-avatar.svg" alt=""/>
+                  <img class="profile-portrait" src="assets/britt-avatar.jpg" alt=""/>
                   <div class="profile-copy">
                     <h1>
-                      Britt John Bagotchay
+                      Britt John C. Bagotchay
                     </h1>
                     <p class="description">
-                      Gaming, music, animation, and stories worth sharing.
+                      bakbakan naa!
                     </p>
                     <p class="creator-meta">
-                      Britt John Bagotchay   ·   Video curator
+                      Britt John C. Bagotchay   ·   Video curator
                     </p>
                   </div>
-                </div><span class="handpicked">Handpicked, not an algorithm</span><span class="pick-count">5 video picks</span>
+                </div><span class="handpicked">miss kona baby ko</span><span class="pick-count">10 video picks</span>
               </div>
               <div class="collection">
                 <div class="collection-toolbar">
                   <div class="filters" aria-label="Video categories">
-                    <label class="filter active" for="view-leo-feed">All picks</label><label class="filter profile-filter" for="profile-leo">Profile</label>
+                    <label class="filter active" for="view-britt-feed">All picks</label><label class="filter profile-filter" for="profile-britt">About</label>
                   </div><span class="sort">Recently added  ↓</span>
                 </div>
-                <div class="video-grid" aria-label="Videos curated by Britt John Bagotchay">
+                <div class="video-grid" aria-label="Videos curated by Britt John C. Bagotchay">
                   <article class="video-card">
                     <div class="thumbnail">
                       <img src="assets/0ca6c.png" alt=""/><span class="duration">16:42</span>
@@ -699,7 +637,7 @@
                     </p>
                     <p class="stats">
                       42K views · 3 days ago
-                    </p><label class="save-button" for="save-22">
+                    </p><label class="save-button" for="save-10">
                     <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                   </article>
                   <article class="video-card">
@@ -750,7 +688,7 @@
                     </p>
                     <p class="stats">
                       103K views · 2 weeks ago
-                    </p><label class="save-button" for="save-20">
+                    </p><label class="save-button" for="save-16">
                     <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                   </article>
                   <article class="video-card">
@@ -770,59 +708,257 @@
                     </p><label class="save-button" for="save-4">
                     <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
                   </article>
-                  <article class="video-card">
-                    <div class="thumbnail">
-                      <img src="assets/f02e4.png" alt=""/><span class="duration">22:10</span>
-                    </div>
-                    <div class="video-title-row">
-                      <h3>
-                        What travel taught me about better tools
-                      </h3><span class="more" aria-hidden="true">⋮</span>
-                    </div>
-                    <p class="channel">
-                      Somewhere Slow
+                </div>
+              </div>
+            </section>
+          </div>
+          <!-- Yasmin's video feed -->
+          <div class="panel-stack panel-stack-yasmin">
+            <section class="creator-panel panel-yasmin" aria-label="Yasmin Ahlexia M. Burgonia's video picks">
+              <div class="creator-profile">
+                <p class="eyebrow">
+                  YASMIN'S VIDEO PICKS
+                </p>
+                <div class="profile-main">
+                  <img class="profile-portrait" src="assets/yasmin-avatar.jpg" alt="Yasmin Ahlexia M. Burgonia"/>
+                  <div class="profile-copy">
+                    <h1>
+                      Yasmin Ahlexia M. Burgonia
+                    </h1>
+                    <p class="description">
+                      It is what it is
                     </p>
-                    <p class="stats">
-                      74K views · 3 weeks ago
-                    </p><label class="save-button" for="save-16">
-                    <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
+                    <p class="creator-meta">
+                      Yasmin Ahlexia M. Burgonia   ·   Video curator
+                    </p>
+                  </div>
+                </div><span class="handpicked">I tried my best</span><span class="pick-count">8 videos · 2 playlists</span>
+              </div>
+              <div class="collection">
+                <div class="collection-toolbar">
+                  <div class="filters" aria-label="Video categories">
+                    <label class="filter active" for="view-yasmin-feed">All picks</label><label class="filter profile-filter" for="profile-yasmin">About</label>
+                  </div><span class="sort">From Yasmin's source</span>
+                </div>
+                <div class="video-grid" aria-label="Videos and playlists curated by Yasmin Ahlexia M. Burgonia">
+                  <article class="video-card">
+                    <a class="thumbnail" href="https://youtu.be/H7A_Ytex7Rc?si=cqwqY_XcrCHxPuKa" target="_blank" rel="noopener noreferrer" aria-label="Open “it’s so over” a playlist on YouTube (opens in a new tab)">
+                      <img src="https://i.ytimg.com/vi/H7A_Ytex7Rc/hqdefault.jpg" alt="Thumbnail for “it’s so over” a playlist" loading="lazy"/>
+                      <span class="duration">PLAYLIST</span>
+                    </a>
+                    <div class="video-title-row">
+                      <h3><a href="https://youtu.be/H7A_Ytex7Rc?si=cqwqY_XcrCHxPuKa" target="_blank" rel="noopener noreferrer">“it’s so over” a playlist</a></h3><span class="more" aria-hidden="true">⋮</span>
+                    </div>
+                    <p class="channel">YouTube playlist</p>
+                    <p class="stats">Picked by Yasmin</p>
                   </article>
                   <article class="video-card">
-                    <div class="thumbnail">
-                      <img src="assets/2d278.png" alt=""/><span class="duration">16:36</span>
-                    </div>
+                    <a class="thumbnail" href="https://youtu.be/ElLmH95PtbU?si=hu2JZ7i820a-M1zy" target="_blank" rel="noopener noreferrer" aria-label="Open Ultimate gut wreching playlist on YouTube (opens in a new tab)">
+                      <img src="https://i.ytimg.com/vi/ElLmH95PtbU/hqdefault.jpg" alt="Thumbnail for Ultimate gut wreching playlist" loading="lazy"/>
+                      <span class="duration">PLAYLIST</span>
+                    </a>
                     <div class="video-title-row">
-                      <h3>
-                        Building a portable creative toolkit
-                      </h3><span class="more" aria-hidden="true">⋮</span>
+                      <h3><a href="https://youtu.be/ElLmH95PtbU?si=hu2JZ7i820a-M1zy" target="_blank" rel="noopener noreferrer">Ultimate gut wreching playlist</a></h3><span class="more" aria-hidden="true">⋮</span>
                     </div>
-                    <p class="channel">
-                      Outside the Frame
-                    </p>
-                    <p class="stats">
-                      57K views · 9 days ago
-                    </p><label class="save-button" for="save-10">
-                    <img class="save-icon" src="assets/b3ce2.svg" alt=""/><span class="unsaved-text">Save</span><span class="saved-text">Saved</span></label>
+                    <p class="channel">YouTube playlist</p>
+                    <p class="stats">Picked by Yasmin</p>
+                  </article>
+                  <article class="video-card">
+                    <a class="thumbnail" href="https://youtu.be/3AbQYLIAXc4?si=2B_eqgoJtF41AoU0" target="_blank" rel="noopener noreferrer" aria-label="Open This is supposed to be my son but theres no way im related to this demon on YouTube (opens in a new tab)">
+                      <img src="https://i.ytimg.com/vi/3AbQYLIAXc4/hqdefault.jpg" alt="Thumbnail for This is supposed to be my son but theres no way im related to this demon" loading="lazy"/>
+                    </a>
+                    <div class="video-title-row">
+                      <h3><a href="https://youtu.be/3AbQYLIAXc4?si=2B_eqgoJtF41AoU0" target="_blank" rel="noopener noreferrer">This is supposed to be my son but theres no way im related to this demon</a></h3><span class="more" aria-hidden="true">⋮</span>
+                    </div>
+                    <p class="channel">YouTube</p>
+                    <p class="stats">Picked by Yasmin</p>
+                  </article>
+                  <article class="video-card">
+                    <a class="thumbnail" href="https://youtu.be/EBZ-TRXXJok?si=ee_Oz0uViNx8ETIh" target="_blank" rel="noopener noreferrer" aria-label="Open Can Minecraft Feel Brand New with Only Vanilla+ Mods? on YouTube (opens in a new tab)">
+                      <img src="https://i.ytimg.com/vi/EBZ-TRXXJok/hqdefault.jpg" alt="Thumbnail for Can Minecraft Feel Brand New with Only Vanilla+ Mods?" loading="lazy"/>
+                    </a>
+                    <div class="video-title-row">
+                      <h3><a href="https://youtu.be/EBZ-TRXXJok?si=ee_Oz0uViNx8ETIh" target="_blank" rel="noopener noreferrer">Can Minecraft Feel Brand New with Only Vanilla+ Mods?</a></h3><span class="more" aria-hidden="true">⋮</span>
+                    </div>
+                    <p class="channel">YouTube</p>
+                    <p class="stats">Picked by Yasmin</p>
+                  </article>
+                  <article class="video-card">
+                    <a class="thumbnail" href="https://youtu.be/xU_CV1_FvM4?si=ji5celNmEwima4Dh" target="_blank" rel="noopener noreferrer" aria-label="Open I automated my Minecraft world in 24 hours on YouTube (opens in a new tab)">
+                      <img src="https://i.ytimg.com/vi/xU_CV1_FvM4/hqdefault.jpg" alt="Thumbnail for I automated my Minecraft world in 24 hours" loading="lazy"/>
+                    </a>
+                    <div class="video-title-row">
+                      <h3><a href="https://youtu.be/xU_CV1_FvM4?si=ji5celNmEwima4Dh" target="_blank" rel="noopener noreferrer">I automated my Minecraft world in 24 hours</a></h3><span class="more" aria-hidden="true">⋮</span>
+                    </div>
+                    <p class="channel">YouTube</p>
+                    <p class="stats">Picked by Yasmin</p>
+                  </article>
+                  <article class="video-card">
+                    <a class="thumbnail" href="https://youtu.be/ooorJZl2Lhs?si=44vziDGKQdEWeIxF" target="_blank" rel="noopener noreferrer" aria-label="Open i recorded this at midnight and thats the only reason this dusty jumpscare got me on YouTube (opens in a new tab)">
+                      <img src="https://i.ytimg.com/vi/ooorJZl2Lhs/hqdefault.jpg" alt="Thumbnail for i recorded this at midnight and thats the only reason this dusty jumpscare got me" loading="lazy"/>
+                    </a>
+                    <div class="video-title-row">
+                      <h3><a href="https://youtu.be/ooorJZl2Lhs?si=44vziDGKQdEWeIxF" target="_blank" rel="noopener noreferrer">i recorded this at midnight and thats the only reason this dusty jumpscare got me</a></h3><span class="more" aria-hidden="true">⋮</span>
+                    </div>
+                    <p class="channel">YouTube</p>
+                    <p class="stats">Picked by Yasmin</p>
+                  </article>
+                  <article class="video-card">
+                    <a class="thumbnail" href="https://youtu.be/itCXZ1gXZg8?si=1xqt2mUoZ3_WIul2" target="_blank" rel="noopener noreferrer" aria-label="Open Doing an entire college semester in 3 days (again) on YouTube (opens in a new tab)">
+                      <img src="https://i.ytimg.com/vi/itCXZ1gXZg8/hqdefault.jpg" alt="Thumbnail for Doing an entire college semester in 3 days (again)" loading="lazy"/>
+                    </a>
+                    <div class="video-title-row">
+                      <h3><a href="https://youtu.be/itCXZ1gXZg8?si=1xqt2mUoZ3_WIul2" target="_blank" rel="noopener noreferrer">Doing an entire college semester in 3 days(again)</a></h3><span class="more" aria-hidden="true">⋮</span>
+                    </div>
+                    <p class="channel">YouTube</p>
+                    <p class="stats">Picked by Yasmin</p>
+                  </article>
+                  <article class="video-card">
+                    <a class="thumbnail" href="https://youtu.be/ItvwIwML3VI?si=xXnPFGpPel-YFxxT" target="_blank" rel="noopener noreferrer" aria-label="Open HAMILTON: A minecraft musical on YouTube (opens in a new tab)">
+                      <img src="https://i.ytimg.com/vi/ItvwIwML3VI/hqdefault.jpg" alt="Thumbnail for HAMILTON: A minecraft musical" loading="lazy"/>
+                    </a>
+                    <div class="video-title-row">
+                      <h3><a href="https://youtu.be/ItvwIwML3VI?si=xXnPFGpPel-YFxxT" target="_blank" rel="noopener noreferrer">HAMILTON: A minecraft musical</a></h3><span class="more" aria-hidden="true">⋮</span>
+                    </div>
+                    <p class="channel">YouTube</p>
+                    <p class="stats">Picked by Yasmin</p>
+                  </article>
+                  <article class="video-card">
+                    <a class="thumbnail" href="https://youtu.be/YIPGcKzuxFU?si=8RblGjU9tXSQw6C2" target="_blank" rel="noopener noreferrer" aria-label="Open Banning Twitch Chat’s favourite words on YouTube (opens in a new tab)">
+                      <img src="https://i.ytimg.com/vi/YIPGcKzuxFU/hqdefault.jpg" alt="Thumbnail for Banning Twitch Chat’s favourite words" loading="lazy"/>
+                    </a>
+                    <div class="video-title-row">
+                      <h3><a href="https://youtu.be/YIPGcKzuxFU?si=8RblGjU9tXSQw6C2" target="_blank" rel="noopener noreferrer">Banning Twitch Chat’s favourite words</a></h3><span class="more" aria-hidden="true">⋮</span>
+                    </div>
+                    <p class="channel">YouTube</p>
+                    <p class="stats">Picked by Yasmin</p>
+                  </article>
+                  <article class="video-card">
+                    <a class="thumbnail" href="https://youtu.be/_70cCObjCpo?si=j4jCZU5YpDIGwicx" target="_blank" rel="noopener noreferrer" aria-label="Open Why You Wish You Could Sleep like a Platypus (and not an elephant) on YouTube (opens in a new tab)">
+                      <img src="https://i.ytimg.com/vi/_70cCObjCpo/hqdefault.jpg" alt="Thumbnail for Why You Wish You Could Sleep like a Platypus (and not an elephant)" loading="lazy"/>
+                    </a>
+                    <div class="video-title-row">
+                      <h3><a href="https://youtu.be/_70cCObjCpo?si=j4jCZU5YpDIGwicx" target="_blank" rel="noopener noreferrer">Why You Wish You Could Sleep like a Platypus (and not an elephant)</a></h3><span class="more" aria-hidden="true">⋮</span>
+                    </div>
+                    <p class="channel">YouTube</p>
+                    <p class="stats">Picked by Yasmin</p>
                   </article>
                 </div>
               </div>
             </section>
           </div>
+          <!-- Sean's video feed -->
+          <div class="panel-stack panel-stack-sean">
+            <section class="creator-panel panel-sean" aria-label="Sean Levin Causaren's video picks">
+              <div class="creator-profile">
+                <p class="eyebrow">
+                  SEAN'S VIDEO PICKS
+                </p>
+                <div class="profile-main">
+                  <img class="profile-portrait" src="assets/sean-avatar.png" alt="Sean Levin Causaren"/>
+                  <div class="profile-copy">
+                    <h1>
+                      Sean Levin Causaren
+                    </h1>
+                    <p class="description">
+                      Grabe Genius 
+                    </p>
+                    <p class="creator-meta">
+                      Sean Levin Causaren   ·   Video curator
+                    </p>
+                  </div>
+                </div><span class="handpicked">Hesthia lang malakas</span><span class="pick-count">10 video picks</span>
+              </div>
+              <div class="collection">
+                <div class="collection-toolbar">
+                  <div class="filters" aria-label="Video categories">
+                    <label class="filter active" for="view-sean-feed">All picks</label><label class="filter profile-filter" for="profile-sean">About</label>
+                  </div><span class="sort">From Sean's source</span>
+                </div>
+                <div class="video-grid sean-video-grid" aria-label="Videos curated by Sean Levin Causaren"></div>
+              </div>
+            </section>
+          </div>
+          <!-- Fitz's video feed -->
+          <div class="panel-stack panel-stack-fitz">
+            <section class="creator-panel panel-fitz" aria-label="Fitz Francis Lilam's video picks">
+              <div class="creator-profile">
+                <p class="eyebrow">
+                  FITZ'S VIDEO PICKS
+                </p>
+                <div class="profile-main">
+                  <img class="profile-portrait" src="assets/fitz-avatar.png" alt="Fitz Francis Lilam"/>
+                  <div class="profile-copy">
+                    <h1>
+                      Fitz Francis Lilam
+                    </h1>
+                    <p class="description">
+                      Nothing is true
+                    </p>
+                    <p class="creator-meta">
+                      Fitz Francis Lilam   ·   Video curator
+                    </p>
+                  </div>
+                </div><span class="handpicked">Everything has a reason</span><span class="pick-count">10 video picks</span>
+              </div>
+              <div class="collection">
+                <div class="collection-toolbar">
+                  <div class="filters" aria-label="Video categories">
+                    <label class="filter active" for="view-fitz-feed">All picks</label><label class="filter profile-filter" for="profile-fitz">About</label>
+                  </div><span class="sort">From Fitz's source</span>
+                </div>
+                <div class="video-grid fitz-video-grid" aria-label="Videos curated by Fitz Francis Lilam"></div>
+              </div>
+            </section>
+          </div>
+          <!-- John's video feed -->
+          <div class="panel-stack panel-stack-john">
+            <section class="creator-panel panel-john" aria-label="John Carl Bernardez's video picks">
+              <div class="creator-profile">
+                <p class="eyebrow">
+                  JOHN'S VIDEO PICKS
+                </p>
+                <div class="profile-main">
+                  <img class="profile-portrait" src="assets/john-avatar.jpg" alt="John Carl Bernardez"/>
+                  <div class="profile-copy">
+                    <h1>
+                      John Carl Bernardez
+                    </h1>
+                    <p class="description">
+                      wow magic
+                    </p>
+                    <p class="creator-meta">
+                      John Carl Bernardez   ·   Video curator
+                    </p>
+                  </div>
+                </div><span class="handpicked">wala.</span><span class="pick-count">8 video picks</span>
+              </div>
+              <div class="collection">
+                <div class="collection-toolbar">
+                  <div class="filters" aria-label="Video categories">
+                    <label class="filter active" for="view-john-feed">All picks</label><label class="filter profile-filter" for="profile-john">About</label>
+                  </div><span class="sort">From John's source</span>
+                </div>
+                <div class="video-grid john-video-grid" aria-label="Videos curated by John Carl Bernardez"></div>
+              </div>
+            </section>
+          </div>
+          <!-- Profile About pages and their video galleries -->
           <div class="portfolio-stack">
-            <article class="portfolio-profile portfolio-leo">
+            <article class="portfolio-profile portfolio-britt">
               <header class="portfolio-hero">
-                <label class="back-to-picks" for="view-leo-feed">← Back to video picks</label>
+                <label class="back-to-picks" for="view-britt-feed">← Back to video picks</label>
                 <div class="portfolio-intro">
-                  <img src="assets/britt-avatar.svg" alt="Britt John Bagotchay"/>
+                  <img src="assets/britt-avatar.jpg" alt="Britt John C. Bagotchay"/>
                   <div>
                     <p class="portfolio-kicker">
-                      VIDEO CURATOR · MUSIC &amp; STORIES
+                      VIDEO CURATOR · GAMING &amp; SPORTS
                     </p>
                     <h1>
-                      Britt John Bagotchay
+                      Britt John C. Bagotchay
                     </h1>
                     <p class="portfolio-tagline">
-                      Sharing games, music, animation, and stories worth watching.
+                      bakbakan naa!
                     </p>
                   </div>
                 </div>
@@ -833,62 +969,59 @@
                     01 · ABOUT ME
                   </p>
                   <h2>
-                    A little context behind the curator.
+                    A student, athlete, and gaming enthusiast.
                   </h2>
                 </div>
                 <div class="about-copy">
                   <p>
-                    I’m Britt John Bagotchay. This page brings together videos I enjoy sharing across gaming, music, animation, and storytelling.
+                    I’m Britt John C. Bagotchay, a first-year Computer Science student at CvSU Indang. I’m a Bulihan Youth Technology Enthusiasts (BYTE) member and a Sepak Takraw varsity player.
                   </p>
                   <p>
-                    From Minecraft videos and animated music to a musical and an interactive story, these are picks for anyone looking for something memorable to watch.
+                    My interests include gaming, game modding, sports, and lurking. 
+                  </p>
+                  <p>
+                    My personal branding: “miss ko na baby ko.”
                   </p>
                   <div class="portfolio-tags">
-                    <span>Gaming</span><span>Music</span><span>Animation</span><span>Storytelling</span>
+                    <span>Gaming</span><span>Modding</span><span>Sports</span><span>BYTE</span>
                   </div>
                 </div>
               </section>
               <section class="portfolio-section skills-section">
                 <div class="section-heading">
                   <p class="portfolio-section-label">
-                    02 · INTERESTS
+                    02 · SKILLS
                   </p>
                   <h2>
-                    A mix of worlds and sounds.
+                    Technical and collaborative skills.
                   </h2>
                 </div>
                 <div class="skill-columns">
                   <div class="skill-card">
-                    <span>Games &amp; interactive stories</span>
+                    <span>Technical skills</span>
                     <ul>
                       <li>
-                        Minecraft creator videos
+                        Programming
                       </li>
                       <li>
-                        Interactive adventures
+                        File management
                       </li>
                       <li>
-                        Unexpected worlds
-                      </li>
-                      <li>
-                        Character-led stories
+                        Video editing
                       </li>
                     </ul>
                   </div>
                   <div class="skill-card accent-skill">
-                    <span>Music &amp; animation</span>
+                    <span>Soft skills</span>
                     <ul>
                       <li>
-                        Vocaloid music
+                        Problem solving &amp; critical thinking
                       </li>
                       <li>
-                        Animated musicals
+                        Teamwork and collaboration
                       </li>
                       <li>
-                        Creative visuals
-                      </li>
-                      <li>
-                        Stories worth revisiting
+                        Communication
                       </li>
                     </ul>
                   </div>
@@ -897,52 +1030,565 @@
               <section class="portfolio-section projects-section">
                 <div class="section-heading">
                   <p class="portfolio-section-label">
-                    03 · FEATURED PICKS
+                    03 · PROJECTS
                   </p>
                   <h2>
-                    Start with a favorite.
+                    A collaborative BYTE project.
                   </h2>
                 </div>
-                <div class="project-grid">
+                <div class="project-grid single-project-grid">
                   <article class="project-card">
                     <span>01</span>
-                    <h3>
-                      Trapping Youtubers in my Horror Hotel in Minecraft
-                    </h3>
-                    <p>
-                      A Minecraft horror challenge with a group of creators.
-                    </p><a href="https://youtu.be/xEHAm9mw0rs?si=nmHAbRzhW7HFsxBQ" target="_blank" rel="noopener noreferrer">Watch video →</a>
+                    <h3>Photobooth Project — BYTE Technology Club</h3>
+                    <p><strong>Contributor · Bulihan Integrated National High School</strong></p>
+                    <p>Collaborated with club members to develop a functional photobooth system and tested it to make sure its features worked as intended.</p>
+                    <p>Worked alongside the member responsible for the HTML portion, suggesting changes and improvements.</p>
                   </article>
-                  <article class="project-card">
-                    <span>02</span>
-                    <h3>
-                      tommy. - mechanical corpse (ft. GUMI)
-                    </h3>
-                    <p>
-                      A music video pick featuring GUMI.
-                    </p><a href="https://youtu.be/Bn0vyXyQ_Zo?si=-jhvah8x1xxi6M5l" target="_blank" rel="noopener noreferrer">Watch video →</a>
-                  </article>
-                  <article class="project-card">
-                    <span>03</span>
-                    <h3>
-                      EPIC: The Musical - FULL MOVIE
-                    </h3>
-                    <p>
-                      A full musical with canon animations and subtitles.
-                    </p><a href="https://youtu.be/jJ9vtKtilG8?si=wPvkQqePTJD_oK-E" target="_blank" rel="noopener noreferrer">Watch video →</a>
-                  </article>
+                </div>
+                <div class="profile-picks-showcase">
+                  <div class="section-heading">
+                    <p class="portfolio-section-label">
+                      ALL VIDEO PICKS
+                    </p>
+                    <h2>
+                      Ten videos worth sharing.
+                    </h2>
+                  </div>
+                  <div class="video-grid britt-portfolio-video-grid" aria-label="All videos curated by Britt John C. Bagotchay"></div>
                 </div>
               </section>
               <section class="portfolio-section contact-section">
                 <div class="contact-copy">
                   <p class="portfolio-section-label">
-                    04 · THE COLLECTION
+                    04 · CONTACT
                   </p>
                   <h2>
-                    Five picks, one place.
+                    Let’s connect.
                   </h2>
-                  <p>Choose any thumbnail to open its video on YouTube.</p>
-                  <label class="back-to-picks" for="view-leo-feed">Browse all five picks →</label>
+                  <p>Contact me by email or Facebook.</p>
+                  <div class="contact-placeholders">
+                    <div class="contact-placeholder">
+                      <strong>Email</strong>
+                      <a href="mailto:alwaysbrittjohn@gmail.com">alwaysbrittjohn@gmail.com</a>
+                    </div>
+                    <div class="contact-placeholder">
+                      <strong>Social links</strong>
+                      <a href="https://www.facebook.com/share/1CPf1ykctB/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    </div>
+                  </div>
+                  <div class="portfolio-actions">
+                    <a class="resume-link" href="resumes/britt-resume.jpg" download="Britt-John-C-Bagotchay-Resume.jpg" data-profile-name="Britt John C. Bagotchay" aria-describedby="resume-note">Download Resume</a>
+                  </div>
+                  <p class="resume-note" id="resume-note">Download Britt's résumé as an image file.</p>
+                </div>
+              </section>
+            </article>
+            <article class="portfolio-profile portfolio-yasmin">
+              <header class="portfolio-hero">
+                <label class="back-to-picks" for="view-yasmin-feed">← Back to video picks</label>
+                <div class="portfolio-intro">
+                  <img src="assets/yasmin-avatar.jpg" alt="Yasmin Ahlexia M. Burgonia"/>
+                  <div>
+                    <p class="portfolio-kicker">
+                      VIDEO CURATOR · CREATIVE ARTS, GAMING &amp; MUSIC
+                    </p>
+                    <h1>
+                      Yasmin Ahlexia M. Burgonia
+                    </h1>
+                    <p class="portfolio-tagline">
+                      It is what it is.
+                    </p>
+                  </div>
+                </div>
+              </header>
+              <section class="portfolio-section about-section">
+                <div>
+                  <p class="portfolio-section-label">
+                    01 · ABOUT ME
+                  </p>
+                  <h2>
+                    A student exploring creative arts, programming, and gaming.
+                  </h2>
+                </div>
+                <div class="about-copy">
+                  <p>
+                    I’m Yasmin, a first-year Computer Science student with an interest in creative arts, programming, and gaming.
+                  </p>
+                  <p>
+                    My background includes National College of Science and Technology, IIRT, and a radio broadcasting competition. 
+                  </p>
+                  <p>
+                    My personal branding: “I tried my best.”
+                  </p>
+                  <div class="portfolio-tags">
+                    <span>Graphic Design</span><span>Gaming</span><span>Music</span>
+                  </div>
+                </div>
+              </section>
+              <section class="portfolio-section skills-section">
+                <div class="section-heading">
+                  <p class="portfolio-section-label">
+                    02 · SKILLS
+                  </p>
+                  <h2>
+                    Creative thinking, technical foundations, and communication.
+                  </h2>
+                </div>
+                <div class="skill-columns">
+                  <div class="skill-card">
+                    <span>Technical skills</span>
+                    <ul>
+                      <li>Programming and computing (Computer Programming 1, Introduction to Computing, DCIT21, and Discrete Structures I)</li>
+                      <li>Computer hardware troubleshooting, repair, and maintenance</li>
+                      <li>Python and HTML</li>
+                    </ul>
+                  </div>
+                  <div class="skill-card accent-skill">
+                    <span>Soft skills</span>
+                    <ul>
+                      <li>Attention to detail</li>
+                      <li>Collaboration</li>
+                      <li>Written and verbal communication</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+              <section class="portfolio-section projects-section">
+                <div class="section-heading">
+                  <p class="portfolio-section-label">
+                    03 · PROJECTS
+                  </p>
+                  <h2>
+                    Making review practice more interactive.
+                  </h2>
+                </div>
+                <div class="project-grid single-project-grid">
+                  <article class="project-card">
+                    <span>01 · MAR 2026</span>
+                    <h3>CSS Buddy</h3>
+                    <p><strong>Practical Research</strong></p>
+                    <p>Created a website focused on the effectiveness of an interactive learning platform and its effect on the review skills of CSS students at National College of Science and Technology - Institute of Industrial Research and Training (NCST-IIRT).</p>
+                  </article>
+                </div>
+                <div class="profile-picks-showcase">
+                  <div class="section-heading">
+                    <p class="portfolio-section-label">
+                      04 · ALL VIDEO PICKS
+                    </p>
+                    <h2>
+                      Eight videos and two playlists worth exploring.
+                    </h2>
+                  </div>
+                  <div class="video-grid yasmin-portfolio-video-grid" aria-label="All videos and playlists curated by Yasmin Ahlexia M. Burgonia"></div>
+                </div>
+              </section>
+              <section class="portfolio-section contact-section">
+                <div class="contact-copy">
+                  <p class="portfolio-section-label">
+                    05 · CONTACT
+                  </p>
+                  <h2>
+                    Let’s connect.
+                  </h2>
+                  <p>Reach out by email or find me on Facebook.</p>
+                  <div class="contact-placeholders">
+                    <div class="contact-placeholder">
+                      <strong>Email</strong>
+                      <a href="mailto:yasminahlexiaburgonia@gmail.com">yasminahlexiaburgonia@gmail.com</a>
+                    </div>
+                    <div class="contact-placeholder">
+                      <strong>Facebook</strong>
+                      <a href="https://www.facebook.com/share/18FxvLs6eD/" target="_blank" rel="noopener noreferrer">Yasmin on Facebook</a>
+                    </div>
+                    <div class="contact-placeholder">
+                      <strong>Online CV</strong>
+                      <a href="https://canva.link/8pgsicweahsko37" target="_blank" rel="noopener noreferrer">View CV on Canva</a>
+                    </div>
+                  </div>
+                  <div class="portfolio-actions">
+                    <a class="resume-link" href="resumes/yasmin-resume.jpg" download="Yasmin-Ahlexia-M-Burgonia-Resume.jpg" data-profile-name="Yasmin Ahlexia M. Burgonia" aria-describedby="yasmin-resume-note">Download Resume</a>
+                  </div>
+                  <p class="resume-note" id="yasmin-resume-note">Download Yasmin's résumé as an image file.</p>
+                </div>
+              </section>
+            </article>
+            <article class="portfolio-profile portfolio-sean">
+              <header class="portfolio-hero">
+                <label class="back-to-picks" for="view-sean-feed">← Back to video picks</label>
+                <div class="portfolio-intro">
+                  <img src="assets/sean-avatar.png" alt="Sean Levin Causaren"/>
+                  <div>
+                    <p class="portfolio-kicker">
+                      VIDEO CURATOR · GAMING &amp; PUZZLES
+                    </p>
+                    <h1>
+                      Sean Levin Causaren
+                    </h1>
+                    <p class="portfolio-tagline">
+                      grabe genius — games, puzzles, and videos that first got me hooked.
+                    </p>
+                  </div>
+                </div>
+              </header>
+              <section class="portfolio-section about-section">
+                <div>
+                  <p class="portfolio-section-label">
+                    01 · ABOUT ME
+                  </p>
+                  <h2>
+                    A student who stays curious.
+                  </h2>
+                </div>
+                <div class="about-copy">
+                  <p>
+                    I’m Sean Levin B. Causaren, a Bachelor of Science in Computer Science student at Cavite State University - Main Campus. I strive to keep learning while making time for the hobbies and interests that inspire me.
+                  </p>
+                  <p>
+                    This collection brings together videos about games and puzzles—interests that have been part of my life since I was starting out with these hobbies. I hope something here catches your attention too. Enjoy!
+                  </p>
+                  <p>
+                    My personal branding: “Hesthia lang malakas”
+                  </p>
+                  <div class="portfolio-tags">
+                    <span>Gaming</span><span>Puzzles</span><span>Curiosity</span><span>Video curation</span>
+                  </div>
+                </div>
+              </section>
+              <section class="portfolio-section skills-section">
+                <div class="section-heading">
+                  <p class="portfolio-section-label">
+                    02 · SKILLS
+                  </p>
+                  <h2>
+                    Learning, creating, and solving.
+                  </h2>
+                </div>
+                <div class="skill-columns">
+                  <div class="skill-card">
+                    <span>Technical skills</span>
+                    <ul>
+                      <li>Programming</li>
+                      <li>Video editing</li>
+                      <li>Audio editing</li>
+                    </ul>
+                  </div>
+                  <div class="skill-card accent-skill">
+                    <span>Soft skills</span>
+                    <ul>
+                      <li>Problem solving &amp; critical thinking</li>
+                      <li>Teamwork &amp; collaboration</li>
+                      <li>Communication</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+              <section class="portfolio-section projects-section">
+                <div class="section-heading">
+                  <p class="portfolio-section-label">
+                    03 · PROJECTS
+                  </p>
+                  <h2>
+                    Projects from my computer science studies.
+                  </h2>
+                </div>
+                <div class="project-grid">
+                  <article class="project-card">
+                    <span>01</span>
+                    <h3>Personal Reviewer</h3>
+                    <p>A website for compiling reviewers from subjects I have taken and the subjects I am currently enrolled in.</p>
+                  </article>
+                  <article class="project-card">
+                    <span>02</span>
+                    <h3>YouTube Recreation</h3>
+                    <p>Created while studying the fundamentals of HTML and CSS.</p>
+                  </article>
+                  <article class="project-card">
+                    <span>03</span>
+                    <h3>Automated Grade Computing System</h3>
+                    <p>My first college project for my Bachelor of Science in Computer Science. It computes grades automatically and outputs a transmutated grade.</p>
+                  </article>
+                </div>
+                <div class="profile-picks-showcase">
+                  <div class="section-heading">
+                    <p class="portfolio-section-label">
+                      ALL VIDEO PICKS
+                    </p>
+                    <h2>
+                      Ten videos that caught my attention.
+                    </h2>
+                  </div>
+                  <div class="video-grid sean-portfolio-video-grid" aria-label="All videos curated by Sean Levin Causaren"></div>
+                </div>
+              </section>
+              <section class="portfolio-section contact-section">
+                <div class="contact-copy">
+                  <p class="portfolio-section-label">
+                    04 · CONTACT
+                  </p>
+                  <h2>
+                    Let’s connect.
+                  </h2>
+                  <p>Reach out by email or find me on social platforms.</p>
+                  <div class="contact-placeholders">
+                    <div class="contact-placeholder">
+                      <strong>Email</strong>
+                      <a href="mailto:seanlevin.causaren1@gmail.com">seanlevin.causaren1@gmail.com</a>
+                    </div>
+                    <div class="contact-placeholder">
+                      <strong>Social links</strong>
+                      <a href="https://www.facebook.com/share/1Boq8vgcvB/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                      <a href="https://www.linkedin.com/in/seancausaren" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </div>
+                  </div>
+                  <div class="portfolio-actions">
+                    <a class="resume-link" href="resumes/sean-resume.png" download="Sean-Levin-Causaren-Resume.png" data-profile-name="Sean Levin Causaren" aria-describedby="sean-resume-note">Download Resume</a>
+                  </div>
+                  <p class="resume-note" id="sean-resume-note">Download Sean's résumé as an image file.</p>
+                </div>
+              </section>
+            </article>
+            <article class="portfolio-profile portfolio-fitz">
+              <header class="portfolio-hero">
+                <label class="back-to-picks" for="view-fitz-feed">← Back to video picks</label>
+                <div class="portfolio-intro">
+                  <img src="assets/fitz-avatar.png" alt="Fitz Francis Lilam"/>
+                  <div>
+                    <p class="portfolio-kicker">
+                      VIDEO CURATOR · HISTORY, SPORTS &amp; CULTURE
+                    </p>
+                    <h1>
+                      Fitz Francis Lilam
+                    </h1>
+                    <p class="portfolio-tagline">
+                      Nothing is true. Everything has a reason.
+                    </p>
+                  </div>
+                </div>
+              </header>
+              <section class="portfolio-section about-section">
+                <div>
+                  <p class="portfolio-section-label">
+                    01 · ABOUT ME
+                  </p>
+                  <h2>
+                    Curious about people, ideas, and the world.
+                  </h2>
+                </div>
+                <div class="about-copy">
+                  <p>
+                    I’m Fitz, a first-year Computer Science student with curiosity in backend programming, cybersecurity, and gaming.
+                  </p>
+                  <p>
+                    I graduated from Nu Dasma Senior High School and am a broadcaster for The NUncio Radio. Outside of technology, I enjoy sports, music, photography, and political philosophy.
+                  </p>
+                  <p>
+                    My personal branding: “Everything has a reason”
+                  </p>
+                  <div class="portfolio-tags">
+                    <span>Sports</span><span>Music</span><span>Photography</span><span>Political philosophy</span><span>Cybersecurity</span>
+                  </div>
+                </div>
+              </section>
+              <section class="portfolio-section skills-section">
+                <div class="section-heading">
+                  <p class="portfolio-section-label">
+                    02 · SKILLS
+                  </p>
+                  <h2>
+                    Building a foundation in technology and communication.
+                  </h2>
+                </div>
+                <div class="skill-columns">
+                  <div class="skill-card">
+                    <span>Technical skills</span>
+                    <ul>
+                      <li>Programming (Computer Programming 1)</li>
+                      <li>HTML and CSS (Introduction to Computing)</li>
+                      <li>Python (beginner)</li>
+                    </ul>
+                  </div>
+                  <div class="skill-card accent-skill">
+                    <span>Soft skills</span>
+                    <ul>
+                      <li>Written and oral communication</li>
+                      <li>Adaptability</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+              <section class="portfolio-section projects-section">
+                <div class="section-heading">
+                  <p class="portfolio-section-label">
+                    03 · PROJECTS
+                  </p>
+                  <h2>
+                    Designing an offline-first hospital information system.
+                  </h2>
+                </div>
+                <div class="project-grid single-project-grid">
+                  <article class="project-card">
+                    <span>01 · SEP 2026</span>
+                    <h3>Smart Medical Information System</h3>
+                    <p><strong>Group concept project · Lead Back-End Architect / Developer</strong></p>
+                    <p>Designed a conceptual model for an offline-first hospital management system using local server LAN setups and embedded SQLite databases.</p>
+                    <p>Formulated local delta synchronization logic to demonstrate offline data consistency and state updates across network endpoints.</p>
+                    <p>Authored back-end system architecture documentation and domain breakdowns for academic evaluation.</p>
+                  </article>
+                </div>
+                <div class="profile-picks-showcase">
+                  <div class="section-heading">
+                    <p class="portfolio-section-label">
+                      ALL VIDEO PICKS
+                    </p>
+                    <h2>
+                      Ten picks spanning sports, history, and ideas.
+                    </h2>
+                  </div>
+                  <div class="video-grid fitz-portfolio-video-grid" aria-label="All videos curated by Fitz Francis Lilam"></div>
+                </div>
+              </section>
+              <section class="portfolio-section contact-section">
+                <div class="contact-copy">
+                  <p class="portfolio-section-label">
+                    04 · CONTACT
+                  </p>
+                  <h2>
+                    Let’s connect.
+                  </h2>
+                  <p>Reach out by email or phone.</p>
+                  <div class="contact-placeholders">
+                    <div class="contact-placeholder">
+                      <strong>Email</strong>
+                      <a href="mailto:lilamfitzfrancis@gmail.com">lilamfitzfrancis@gmail.com</a>
+                    </div>
+                    <div class="contact-placeholder">
+                      <strong>Phone</strong>
+                      <a href="tel:09955467549">09955467549</a>
+                    </div>
+                  </div>
+                  <div class="portfolio-actions">
+                    <a class="resume-link" href="resumes/fitz-resume.png" download="Fitz-Francis-Lilam-Resume.png" data-profile-name="Fitz Francis Lilam" aria-describedby="fitz-resume-note">Download Resume</a>
+                  </div>
+                  <p class="resume-note" id="fitz-resume-note">Download Fitz's résumé as an image file.</p>
+                </div>
+              </section>
+            </article>
+            <article class="portfolio-profile portfolio-john">
+              <header class="portfolio-hero">
+                <label class="back-to-picks" for="view-john-feed">← Back to video picks</label>
+                <div class="portfolio-intro">
+                  <img src="assets/john-avatar.jpg" alt="John Carl Bernardez"/>
+                  <div>
+                    <p class="portfolio-kicker">
+                      VIDEO CURATOR · GAMING &amp; READING
+                    </p>
+                    <h1>
+                      John Carl Bernardez
+                    </h1>
+                    <p class="portfolio-tagline">
+                      wow magic
+                    </p>
+                  </div>
+                </div>
+              </header>
+              <section class="portfolio-section about-section">
+                <div>
+                  <p class="portfolio-section-label">
+                    01 · ABOUT ME
+                  </p>
+                  <h2>
+                    Curious about gaming, reading, and the world.
+                  </h2>
+                </div>
+                <div class="about-copy">
+                  <p>
+                    I’m a student at Cavite State University - Main Campus with interests in gaming and reading.
+                  </p>
+                  <p>
+                    My personal branding: wala.
+                  </p>
+                  <div class="portfolio-tags">
+                    <span>Gaming</span><span>Reading</span>
+                  </div>
+                </div>
+              </section>
+              <section class="portfolio-section skills-section">
+                <div class="section-heading">
+                  <p class="portfolio-section-label">
+                    02 · SKILLS
+                  </p>
+                  <h2>
+                    Building a foundation in programming and collaboration.
+                  </h2>
+                </div>
+                <div class="skill-columns">
+                  <div class="skill-card">
+                    <span>Technical skills</span>
+                    <ul>
+                      <li>Programming fundamentals</li>
+                      <li>HTML and CSS</li>
+                      <li>Python</li>
+                    </ul>
+                  </div>
+                  <div class="skill-card accent-skill">
+                    <span>Soft skills</span>
+                    <ul>
+                      <li>Adaptability</li>
+                      <li>Collaboration</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+              <section class="portfolio-section projects-section">
+                <div class="section-heading">
+                  <p class="portfolio-section-label">
+                    03 · PROJECTS
+                  </p>
+                  <h2>
+                    A project from my studies.
+                  </h2>
+                </div>
+                <div class="project-grid single-project-grid">
+                  <article class="project-card">
+                    <span>ACADEMIC PROJECT</span>
+                    <h3>Automated Computing of Grade System</h3>
+                  </article>
+                </div>
+                <div class="profile-picks-showcase">
+                  <div class="section-heading">
+                    <p class="portfolio-section-label">
+                      ALL VIDEO PICKS
+                    </p>
+                    <h2>
+                      Eight picks spanning games, survival, history, and animation.
+                    </h2>
+                  </div>
+                  <div class="video-grid john-portfolio-video-grid" aria-label="All videos curated by John Carl Bernardez"></div>
+                </div>
+              </section>
+              <section class="portfolio-section contact-section">
+                <div class="contact-copy">
+                  <p class="portfolio-section-label">
+                    04 · CONTACT
+                  </p>
+                  <h2>
+                    Let’s connect.
+                  </h2>
+                  <p>Reach out by email or phone.</p>
+                  <div class="contact-placeholders">
+                    <div class="contact-placeholder">
+                      <strong>Email</strong>
+                      <a href="mailto:johncarl.bernardez@cvsu.edu.ph">johncarl.bernardez@cvsu.edu.ph</a>
+                    </div>
+                    <div class="contact-placeholder">
+                      <strong>Phone</strong>
+                      <a href="tel:09392076516">09392076516</a>
+                    </div>
+                  </div>
+                  <div class="portfolio-actions">
+                    <a class="resume-link" href="resumes/john-carl-bernardez-resume.jpg" download="John-Carl-Bernardez-Resume.jpg" data-profile-name="John Carl Bernardez" aria-describedby="john-resume-note">Download Resume</a>
+                  </div>
+                  <p class="resume-note" id="john-resume-note">Download John's résumé as an image file.</p>
                 </div>
               </section>
             </article>
@@ -950,167 +1596,6 @@
         </main>
       </div>
     </div>
-    <script>
-      const brittVideos = [
-        {
-          title: "Trapping Youtubers in my Horror Hotel in Minecraft",
-          url: "https://youtu.be/xEHAm9mw0rs?si=nmHAbRzhW7HFsxBQ",
-          thumbnail: "assets/britt-video-1.jpg",
-          saveId: "save-0",
-        },
-        {
-          title: "Destroying A World That Doesn't Exist",
-          url: "https://youtu.be/NnTycJg1MIo?si=3Mxq4d6JzpkNxH_v",
-          thumbnail: "assets/britt-video-2.jpg",
-          saveId: "save-2",
-        },
-        {
-          title: "tommy. - mechanical corpse (ft. GUMI)",
-          url: "https://youtu.be/Bn0vyXyQ_Zo?si=-jhvah8x1xxi6M5l",
-          thumbnail: "assets/britt-video-3.jpg",
-          saveId: "save-4",
-        },
-        {
-          title: "EPIC: The Musical - FULL MOVIE (with Canon Animations and Subtitles)",
-          url: "https://youtu.be/jJ9vtKtilG8?si=wPvkQqePTJD_oK-E",
-          thumbnail: "assets/britt-video-4.jpg",
-          saveId: "save-6",
-        },
-        {
-          title: "In Space with Markiplier: Part 1",
-          url: "https://youtu.be/j64oZLF443g?si=kqDoBq0McWNPy8pE",
-          thumbnail: "assets/britt-video-5.jpg",
-          saveId: "save-8",
-        },
-      ];
-      const brittName = "Britt John Bagotchay";
-      const brittAvatar = "assets/britt-avatar.svg";
-
-      function updateBrittCards(cards) {
-        cards.forEach((card, index) => {
-          const video = brittVideos[index];
-          if (!video) {
-            card.remove();
-            return;
-          }
-
-          const thumbnail = card.querySelector(".thumbnail");
-          const title = card.querySelector(".video-title-row h3");
-          if (!thumbnail || !title) {
-            throw new Error("A Britt video card is missing its thumbnail or title.");
-          }
-
-          const link = document.createElement("a");
-          link.className = "thumbnail";
-          link.href = video.url;
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
-          link.setAttribute("aria-label", `Watch ${video.title} on YouTube (opens in a new tab)`);
-
-          const image = document.createElement("img");
-          image.src = video.thumbnail;
-          image.alt = `Thumbnail for ${video.title}`;
-          link.append(image);
-          thumbnail.replaceWith(link);
-          title.textContent = video.title;
-
-          const channel = card.querySelector(".channel");
-          if (channel) {
-            channel.textContent = "YouTube";
-          }
-
-          const stats = card.querySelector(".stats");
-          if (stats) {
-            stats.textContent = `Curated by ${brittName}`;
-          }
-
-          const curator = card.querySelector('.video-curator[for="profile-leo"]');
-          if (curator) {
-            const curatorName = curator.querySelector("strong");
-            if (curatorName) {
-              curatorName.textContent = brittName;
-            }
-            const avatar = curator.querySelector("img");
-            if (avatar) {
-              avatar.src = brittAvatar;
-              avatar.alt = "";
-            }
-          }
-
-          const saveButton = card.querySelector(".save-button");
-          if (saveButton) {
-            saveButton.htmlFor = video.saveId;
-          }
-        });
-      }
-
-      const homeBrittCards = Array.from(
-        document.querySelectorAll(".home-video-grid .video-card"),
-      ).filter((card) => card.querySelector('.video-curator[for="profile-leo"]'));
-      const savedBrittCards = Array.from(
-        document.querySelectorAll(".saved-video-grid .video-card"),
-      ).filter((card) => card.querySelector('.video-curator[for="profile-leo"]'));
-      const brittFeedCards = Array.from(
-        document.querySelectorAll(".panel-leo .video-grid .video-card"),
-      );
-
-      updateBrittCards(homeBrittCards);
-      updateBrittCards(savedBrittCards);
-      updateBrittCards(brittFeedCards);
-
-      ["save-10", "save-12", "save-14", "save-16", "save-18", "save-20", "save-22"].forEach((id) => {
-        const saveControl = document.getElementById(id);
-        if (saveControl) {
-          saveControl.remove();
-        }
-      });
-
-      document.querySelectorAll(".person-leo img, .panel-leo .profile-portrait, .portfolio-leo .portfolio-intro img").forEach((avatar) => {
-        avatar.src = brittAvatar;
-      });
-      document.querySelectorAll(".video-curator[for='profile-leo'] strong").forEach((name) => {
-        name.textContent = brittName;
-      });
-      document.querySelectorAll(".video-curator[for='profile-leo'] img").forEach((avatar) => {
-        avatar.src = brittAvatar;
-        avatar.alt = "";
-      });
-      brittVideos.forEach((video) => {
-        const saveControl = document.getElementById(video.saveId);
-        if (saveControl) {
-          saveControl.setAttribute("aria-label", `Save ${video.title} from ${brittName}`);
-        }
-      });
-
-      const discoverSearch = document.getElementById("discover-search");
-      const discoverGrid = document.querySelector(".home-video-grid");
-      if (!discoverSearch || !discoverGrid) {
-        throw new Error("The Discover search interface is incomplete.");
-      }
-
-      const discoverCards = Array.from(discoverGrid.querySelectorAll(".video-card"));
-      const searchEmptyState = discoverGrid.querySelector(".search-empty-state");
-      if (!searchEmptyState) {
-        throw new Error("The Discover search results message is missing.");
-      }
-
-      discoverSearch.addEventListener("input", () => {
-        const query = discoverSearch.value.trim().toLowerCase();
-        let visibleCount = 0;
-
-        discoverCards.forEach((card) => {
-          const matches = card.textContent.toLowerCase().includes(query);
-          card.hidden = !matches;
-          if (matches) {
-            visibleCount += 1;
-          }
-        });
-
-        searchEmptyState.hidden = visibleCount > 0;
-        searchEmptyState.textContent = visibleCount
-          ? ""
-          : `No videos match "${discoverSearch.value.trim()}".`;
-      });
-    </script>
+    <script src="app.js"></script>
   </body>
 </html>
